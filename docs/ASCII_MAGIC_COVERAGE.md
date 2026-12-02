@@ -215,7 +215,7 @@ The other 163 presets are not visible without an account, so they are not claime
 ## Stages
 
 1. ✅ Done: Vignette, Scan Lines, Film Dust, Fragment, Sharpen, Reduce Noise, Diffuse (new); Chromatic linear mode, Blur Lens and Progressive modes, per-channel Levels (improved). Sharpen, Reduce Noise, Diffuse and Chromatic run on the GPU (1 to 3 ms at 1080p) with a matching CPU fallback.
-2. Glyph modes: ASCII ramps, background modes, coverage, Character Bloom and Chromatic, Studio, Mixed, true Block and Braille.
+2. ✅ Done: ASCII ramps, background modes, coverage, Character Bloom and Chromatic, Studio preset, Mixed, true Block, Quadrant and Braille. (Forensic ramp skipped: its glyph set is not public.)
 3. Dither engine: algorithms, palettes, Mezzotint.
 4. Glass: Frosted, Stained, Shatter, Glass Orb, Vitrine facets, Liquid Glass textures.
 5. Print and paint: Comic, Sketch, Warhol, Woodblock, Watercolor, Engraving lines.

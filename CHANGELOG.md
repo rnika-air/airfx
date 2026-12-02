@@ -4,6 +4,12 @@ Each release's section becomes its GitHub Release notes. Write changes under
 **Unreleased** as you go; `npm run release` turns that into the new version.
 
 ## Unreleased
+### ASCII Renderer
+- New character sets: Classic (@#S08X), Ink, Mixed Glyphs, Alpha, Numeric, Hacker, Bars, Quadrants, Minimal, Geometric.
+- True Half Blocks, True Quadrant Blocks and True Braille Dots, drawn from real sub-pixels.
+- Background: solid colour, blurred picture, original picture or transparent. Coverage thins cells evenly without flicker.
+- Character Bloom (glyph glow) and Character Chromatic (RGB split per glyph); new presets including Studio and Classic Terminal.
+- Fixed: the anti-flicker memory no longer carries over between renders or after a seek.
 
 ## v5.5.1 (2026-11-19)
 ### Intro
