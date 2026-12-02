@@ -4,6 +4,8 @@ Each release's section becomes its GitHub Release notes. Write changes under
 **Unreleased** as you go; `npm run release` turns that into the new version.
 
 ## Unreleased
+
+## v5.6.0 (2026-12-02)
 ### ASCII Renderer
 - New character sets: Classic (@#S08X), Ink, Mixed Glyphs, Alpha, Numeric, Hacker, Bars, Quadrants, Minimal, Geometric.
 - True Half Blocks, True Quadrant Blocks and True Braille Dots, drawn from real sub-pixels.
